@@ -20,3 +20,12 @@ function toggleTask(tasks, id) {
     task.id === id ? {...task, completed: !task.completed } : task 
   );
 }
+
+function editTask(tasks, id, newText) {
+  const trimmed = newText.trim();
+  if (!trimmed) return tasks;
+
+  return tasks.map((task) => 
+    task.id === id ? {...task, text: trimmed } : task 
+  );
+}
