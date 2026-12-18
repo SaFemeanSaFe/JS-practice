@@ -1,3 +1,13 @@
-export function sumEven(numbers) {
-  return numbers.filter((n) => n % 2 === 0).reduce((acc, n) => acc + n, 0);
+function sumNumbers(numbers) {
+  let total = 0;
+
+  for (const num of numbers) {
+    total += num;
+  }
+
+  return total;
 }
+
+
+const args = process.argv.slice(2).map(Number);
+console.log(sumNumbers(args));
