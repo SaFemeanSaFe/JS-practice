@@ -10,3 +10,7 @@ function addTask(tasks, text) {
 
   return [...tasks, newTask];
 }
+
+function removeTask(tasks, id) {
+  return tasks.filter((task) => task.id !== id);
+}
