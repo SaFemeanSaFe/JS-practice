@@ -15,3 +15,7 @@ function filterEven(numbers) {
 function doubleNumbers(numbers) {
   return numbers.map((num) => num * 2);
 }
+
+function findFirstGreaterThanTen(numbers) {
+  return numbers.find((num) => num > 10);
+}
