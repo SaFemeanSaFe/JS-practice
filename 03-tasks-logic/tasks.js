@@ -14,3 +14,9 @@ function addTask(tasks, text) {
 function removeTask(tasks, id) {
   return tasks.filter((task) => task.id !== id);
 }
+
+function toggleTask(tasks, id) {
+  return tasks.map((task) =>
+    task.id === id ? {...task, completed: !task.completed } : task 
+  );
+}
