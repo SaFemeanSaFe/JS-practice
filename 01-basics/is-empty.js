@@ -1,3 +1,4 @@
-export function isEmpty(value) {
-  return typeof value !== "string" || value.trim().length === 0;
+function isEmpty(value) {
+  if (typeof value !== "string") return true;
+  return value.trim() === "";
 }
