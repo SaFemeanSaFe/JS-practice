@@ -29,3 +29,11 @@ function editTask(tasks, id, newText) {
     task.id === id ? {...task, text: trimmed } : task 
   );
 }
+
+function countActive(tasks) {
+  return tasks.filter((task) => !task.completed).length;
+}
+
+function clearCompleted(tasks) {
+  return tasks.filter((task) => !task.completed);
+}
