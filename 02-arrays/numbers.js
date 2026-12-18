@@ -8,6 +8,6 @@ function sumNumbers(numbers) {
   return total;
 }
 
-
-const args = process.argv.slice(2).map(Number);
-console.log(sumNumbers(args));
+function filterEven(numbers) {
+  return numbers.filter((num) => num % 2 === 0);
+}
